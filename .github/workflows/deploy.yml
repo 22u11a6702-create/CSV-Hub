@@ -40,6 +40,8 @@ jobs:
       - name: Build frontend
         run: npm run build
         working-directory: frontend
+        env:
+          VITE_API_BASE_URL: https://csv-hub.onrender.com/api
 
       - name: Upload frontend build
         uses: actions/upload-pages-artifact@v3
